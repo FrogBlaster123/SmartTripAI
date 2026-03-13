@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1008386275005",
+    "project_id": "smart-trip-ai-7c3de",
+    "storage_bucket": "smart-trip-ai-7c3de.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1008386275005:android:3779e70667e353b02c29d4",
+        "android_client_info": {
+          "package_name": "com.example.smart_trip"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1008386275005-pv0834proo5gs5d5djmf8ecjhns79mk2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOJoCiAMg_1Gku78hMolY2VT9ejTnb-kI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1008386275005-pv0834proo5gs5d5djmf8ecjhns79mk2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
